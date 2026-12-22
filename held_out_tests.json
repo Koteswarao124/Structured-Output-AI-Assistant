@@ -1,0 +1,45 @@
+
+{
+  "held_out_messages": [
+    {
+      "id": "H01",
+      "question": "Can I get a library book?",
+      "expected_category": "library"
+    },
+    {
+      "id": "H02",
+      "question": "Where should I return borrowed books?",
+      "expected_category": "library"
+    },
+    {
+      "id": "H03",
+      "question": "Can you tell me about the exam timetable?",
+      "expected_category": "exams"
+    },
+    {
+      "id": "H04",
+      "question": "Where do I get my hall ticket?",
+      "expected_category": "exams"
+    },
+    {
+      "id": "H05",
+      "question": "Where can I ask for student support?",
+      "expected_category": "other"
+    },
+    {
+      "id": "H06",
+      "question": "Who should I contact for campus help?",
+      "expected_category": "other"
+    },
+    {
+      "id": "H07",
+      "question": "Where can I find the chemistry lab?",
+      "expected_category": "laboratory"
+    },
+    {
+      "id": "H08",
+      "question": "Are practical sessions held in the computer laboratory?",
+      "expected_category": "laboratory"
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+
+{
+  "test_messages": [
+    {
+      "id": "T01",
+      "question": "Where can I borrow books?",
+      "expected_category": "library"
+    },
+    {
+      "id": "T02",
+      "question": "How do I return a library book?",
+      "expected_category": "library"
+    },
+    {
+      "id": "T03",
+      "question": "What are the library opening hours?",
+      "expected_category": "library"
+    },
+    {
+      "id": "T04",
+      "question": "When is the semester examination?",
+      "expected_category": "exams"
+    },
+    {
+      "id": "T05",
+      "question": "Where can I download my hall ticket?",
+      "expected_category": "exams"
+    },
+    {
+      "id": "T06",
+      "question": "When will exam results be released?",
+      "expected_category": "exams"
+    },
+    {
+      "id": "T07",
+      "question": "How can I contact student support?",
+      "expected_category": "other"
+    },
+    {
+      "id": "T08",
+      "question": "Where can I get my student ID?",
+      "expected_category": "other"
+    },
+    {
+      "id": "T09",
+      "question": "Who handles student complaints?",
+      "expected_category": "other"
+    },
+    {
+      "id": "T10",
+      "question": "When is the Python lab?",
+      "expected_category": "laboratory"
+    },
+    {
+      "id": "T11",
+      "question": "How can I borrow laboratory equipment?",
+      "expected_category": "laboratory"
+    },
+    {
+      "id": "T12",
+      "question": "What is the computer laboratory schedule?",
+      "expected_category": "laboratory"
+    }
+  ],
+  "invalid_responses": [
+    {
+      "id": "I01",
+      "description": "Invalid category",
+      "response": "{\"category\":\"admin\",\"reply\":\"Hello\"}"
+    },
+    {
+      "id": "I02",
+      "description": "Empty reply",
+      "response": "{\"category\":\"library\",\"reply\":\"\"}"
+    },
+    {
+      "id": "I03",
+      "description": "Malformed JSON",
+      "response": "{\"category\":\"library\",\"reply\":}"
+    },
+    {
+      "id": "I04",
+      "description": "Unexpected field",
+      "response": "{\"category\":\"library\",\"reply\":\"Hello\",\"date\":\"Monday\"}"
+    },
+    {
+      "id": "I05",
+      "description": "Wrong data structure",
+      "response": "[\"library\",\"Hello\"]"
+    }
+  ]
+}

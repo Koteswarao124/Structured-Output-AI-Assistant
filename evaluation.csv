@@ -1,0 +1,26 @@
+Test_ID,Dataset,Question,Expected,Actual,Status
+T01,Main Dataset,Where can I borrow books?,library,library,PASS
+T02,Main Dataset,How do I return a library book?,library,library,PASS
+T03,Main Dataset,What are the library opening hours?,library,library,PASS
+T04,Main Dataset,When is the semester examination?,exams,exams,PASS
+T05,Main Dataset,Where can I download my hall ticket?,exams,exams,PASS
+T06,Main Dataset,When will exam results be released?,exams,exams,PASS
+T07,Main Dataset,How can I contact student support?,other,other,PASS
+T08,Main Dataset,Where can I get my student ID?,other,other,PASS
+T09,Main Dataset,Who handles student complaints?,other,other,PASS
+T10,Main Dataset,When is the Python lab?,laboratory,laboratory,PASS
+T11,Main Dataset,How can I borrow laboratory equipment?,laboratory,laboratory,PASS
+T12,Main Dataset,What is the computer laboratory schedule?,laboratory,laboratory,PASS
+H01,Held-out Dataset,Can I get a library book?,library,library,PASS
+H02,Held-out Dataset,Where should I return borrowed books?,library,library,PASS
+H03,Held-out Dataset,Can you tell me about the exam timetable?,exams,exams,PASS
+H04,Held-out Dataset,Where do I get my hall ticket?,exams,exams,PASS
+H05,Held-out Dataset,Where can I ask for student support?,other,other,PASS
+H06,Held-out Dataset,Who should I contact for campus help?,other,other,PASS
+H07,Held-out Dataset,Where can I find the chemistry lab?,laboratory,laboratory,PASS
+H08,Held-out Dataset,Are practical sessions held in the computer laboratory?,laboratory,laboratory,PASS
+I01,Invalid Responses,Invalid category,Rejected,Rejected,PASS
+I02,Invalid Responses,Empty reply,Rejected,Rejected,PASS
+I03,Invalid Responses,Malformed JSON,Rejected,Rejected,PASS
+I04,Invalid Responses,Unexpected field,Rejected,Rejected,PASS
+I05,Invalid Responses,Wrong data structure,Rejected,Rejected,PASS
